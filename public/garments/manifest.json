@@ -1,0 +1,251 @@
+{
+  "generator": "src/garments/svg.ts",
+  "license": "Original work, MIRRA demo, CC0-1.0",
+  "products": {
+    "essential-white-tee": {
+      "tryOn": true,
+      "colors": [
+        "white",
+        "heather",
+        "navy"
+      ],
+      "spec": {
+        "sleeve": "short",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1,
+        "drop": 0
+      }
+    },
+    "oversized-black-tee": {
+      "tryOn": true,
+      "colors": [
+        "black",
+        "charcoal",
+        "bone"
+      ],
+      "spec": {
+        "sleeve": "short",
+        "sleeveFrac": 0.56,
+        "sleeveEase": 1.16,
+        "drop": 0.05
+      }
+    },
+    "sand-linen-shirt": {
+      "tryOn": true,
+      "colors": [
+        "sand",
+        "white",
+        "sky"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1,
+        "drop": 0
+      }
+    },
+    "midnight-oxford-shirt": {
+      "tryOn": true,
+      "colors": [
+        "midnight",
+        "oxford-blue",
+        "white"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1,
+        "drop": 0
+      }
+    },
+    "urban-black-hoodie": {
+      "tryOn": true,
+      "colors": [
+        "black",
+        "olive",
+        "cream"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.1,
+        "drop": 0
+      }
+    },
+    "stone-grey-sweatshirt": {
+      "tryOn": true,
+      "colors": [
+        "stone",
+        "ink",
+        "oat"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.05,
+        "drop": 0
+      }
+    },
+    "classic-denim-jacket": {
+      "tryOn": true,
+      "colors": [
+        "indigo",
+        "washed",
+        "black"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.12,
+        "drop": 0
+      }
+    },
+    "olive-utility-jacket": {
+      "tryOn": true,
+      "colors": [
+        "olive",
+        "khaki",
+        "black"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.12,
+        "drop": 0
+      }
+    },
+    "straight-blue-jeans": {
+      "tryOn": false,
+      "colors": [
+        "mid",
+        "dark"
+      ],
+      "spec": null
+    },
+    "tailored-beige-trousers": {
+      "tryOn": false,
+      "colors": [
+        "beige",
+        "charcoal"
+      ],
+      "spec": null
+    },
+    "everyday-white-crop": {
+      "tryOn": true,
+      "colors": [
+        "white",
+        "black",
+        "lilac"
+      ],
+      "spec": {
+        "sleeve": "short",
+        "sleeveFrac": 0.34,
+        "sleeveEase": 0.9,
+        "drop": 0
+      }
+    },
+    "black-ribbed-top": {
+      "tryOn": true,
+      "colors": [
+        "black",
+        "ivory",
+        "mocha"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 0.82,
+        "drop": 0
+      }
+    },
+    "ivory-satin-blouse": {
+      "tryOn": true,
+      "colors": [
+        "ivory",
+        "champagne",
+        "violet"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.1,
+        "drop": 0
+      }
+    },
+    "oversized-beige-blazer": {
+      "tryOn": true,
+      "colors": [
+        "beige",
+        "black",
+        "grey"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.1,
+        "drop": 0
+      }
+    },
+    "midnight-black-dress": {
+      "tryOn": false,
+      "colors": [
+        "black",
+        "wine"
+      ],
+      "spec": null
+    },
+    "summer-linen-dress": {
+      "tryOn": false,
+      "colors": [
+        "white",
+        "terracotta",
+        "sage"
+      ],
+      "spec": null
+    },
+    "womens-denim-jacket": {
+      "tryOn": true,
+      "colors": [
+        "washed",
+        "indigo",
+        "ecru"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.02,
+        "drop": 0
+      }
+    },
+    "soft-grey-hoodie": {
+      "tryOn": true,
+      "colors": [
+        "grey",
+        "lilac",
+        "black"
+      ],
+      "spec": {
+        "sleeve": "long",
+        "sleeveFrac": 0.42,
+        "sleeveEase": 1.1,
+        "drop": 0
+      }
+    },
+    "wide-leg-trousers": {
+      "tryOn": false,
+      "colors": [
+        "black",
+        "cream"
+      ],
+      "spec": null
+    },
+    "high-rise-blue-jeans": {
+      "tryOn": false,
+      "colors": [
+        "mid",
+        "light"
+      ],
+      "spec": null
+    }
+  }
+}

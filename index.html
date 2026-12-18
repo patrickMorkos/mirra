@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#F8F7F4" />
+    <meta name="description" content="MIRRA is a fictional fashion store prototype with an on-device AI fitting room: upload a photo, take one with your camera, or try the live mirror." />
+    <!-- Everything this page loads comes from its own origin. Photos and camera frames are processed in the browser and are never sent anywhere. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>MIRRA — See yourself differently</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>MIRRA needs JavaScript to run its on-device fitting room.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

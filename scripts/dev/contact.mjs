@@ -1,0 +1,14 @@
+import { chromium } from 'playwright-core';
+import { readdirSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+const dir = resolve('public/garments');
+const files = readdirSync(dir).filter(f => f.endsWith('.svg'));
+const html = `<html><body style="margin:0;background:#F8F7F4;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;font:10px sans-serif">${files.map(f=>`<div><img src="file:///${join(dir,f).replace(/\\/g,'/')}" style="width:100%;background:#ECEAE4"><div>${f.slice(0,34)}</div></div>`).join('')}</body></html>`;
+const out = resolve(process.argv[2]);
+writeFileSync(out + '.html', html);
+const b = await chromium.launch({ channel: 'msedge' });
+const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+await p.goto('file:///' + (out + '.html').replace(/\\/g,'/'));
+await p.waitForTimeout(800);
+await p.screenshot({ path: out + '.png', fullPage: true });
+await b.close();
